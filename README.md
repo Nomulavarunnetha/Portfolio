@@ -1,0 +1,67 @@
+# 👨‍💻 Nomula Varun Netha - Portfolio
+
+Welcome to my personal portfolio website 🚀  
+This portfolio showcases my skills, projects, and certifications.
+
+🔗 **Live Website:**  
+https://nomulavarunnetha.github.io/Portfolio/
+
+---
+
+## 📌 About Me
+
+I am a B.Tech Information Technology graduate passionate about building real-world applications.
+
+- 💻 Python
+- 🌐 Web Developer
+- 🧪 QA Enthusiast
+- 📊 Data Analyst Learner
+
+I enjoy learning from scratch and building practical projects.
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- Git & GitHub
+
+---
+
+## 📂 Projects
+
+### 🏦 Loan Risk Analyzer
+Built a full-stack Loan Risk Analysis system. Implemented authentication, CRUD, dashboard, and filtering. Integrated SQL Server with Flask backend. Designed clean and responsive UI
+
+### 👤 Smart Attendance System
+Face recognition attendance system using anti-spoofing techniques.
+
+### 📊 Amazon Sales Data Analysis
+Data analysis project using Python and Pandas to generate insights.
+
+---
+
+## 🎓 Certifications
+
+- Python Certification  
+- Data Science with Gen-AI Certification  
+
+---
+
+## 📞 Contact
+
+- 📧 Email: nsantosh5885@gmail.com  
+- 📱 Phone: +91 9110594627  
+- 🔗 LinkedIn: https://www.linkedin.com/in/nomula-varun-41ba74214/?skipRedirect=true  
+- 💻 GitHub: https://github.com/Nomulavarunnetha  
+
+---
+
+## 🚀 How to Run Locally
+
+```bash
+git clone https://nomulavarunnetha.github.io/Portfolio/
+cd portfolio
