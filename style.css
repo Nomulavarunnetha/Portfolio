@@ -752,3 +752,15 @@ body.loaded #loader {
     padding: 18px;
   }
 }
+body {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 182, 193, 0.18), transparent 30%), /* soft pink */
+    radial-gradient(circle at 80% 10%, rgba(173, 216, 230, 0.18), transparent 30%), /* light blue */
+    radial-gradient(circle at 30% 80%, rgba(221, 160, 221, 0.16), transparent 35%), /* plum */
+    radial-gradient(circle at 90% 70%, rgba(152, 251, 152, 0.14), transparent 35%), /* mint green */
+    linear-gradient(135deg, #0a0f1f 0%, #111827 40%, #1e293b 100%);
+  
+  color: #f8fafc;
+  line-height: 1.6;
+  overflow-x: hidden;
+}

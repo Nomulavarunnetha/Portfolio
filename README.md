@@ -1,18 +1,18 @@
-# 👨‍💻 Nomula Varun Netha - Portfolio
+# 👨‍💻 Nomula Varun - Portfolio
 
 Welcome to my personal portfolio website 🚀  
 This portfolio showcases my skills, projects, and certifications.
 
 🔗 **Live Website:**  
-https://nomulavarunnetha.github.io/Portfolio/
+https://SantoshKumarNeyyala.github.io/Portfolio/
 
 ---
 
 ## 📌 About Me
 
-I am a B.Tech Information Technology graduate passionate about building real-world applications.
+I am a B.Tech Engineering graduate passionate about building real-world applications.
 
-- 💻 Python
+- 💻 Python Developer
 - 🌐 Web Developer
 - 🧪 QA Enthusiast
 - 📊 Data Analyst Learner
@@ -33,8 +33,8 @@ I enjoy learning from scratch and building practical projects.
 
 ## 📂 Projects
 
-### 🏦 Loan Risk Analyzer
-Built a full-stack Loan Risk Analysis system. Implemented authentication, CRUD, dashboard, and filtering. Integrated SQL Server with Flask backend. Designed clean and responsive UI
+### 🏦 SmartBank
+A secure banking workflow simulation system with authentication and transaction handling.
 
 ### 👤 Smart Attendance System
 Face recognition attendance system using anti-spoofing techniques.
@@ -46,7 +46,7 @@ Data analysis project using Python and Pandas to generate insights.
 
 ## 🎓 Certifications
 
-- Python Certification  
+- Python Full Stack Certification  
 - Data Science with Gen-AI Certification  
 
 ---
@@ -55,13 +55,13 @@ Data analysis project using Python and Pandas to generate insights.
 
 - 📧 Email: nsantosh5885@gmail.com  
 - 📱 Phone: +91 9110594627  
-- 🔗 LinkedIn: https://www.linkedin.com/in/nomula-varun-41ba74214/?skipRedirect=true  
-- 💻 GitHub: https://github.com/Nomulavarunnetha  
+- 🔗 LinkedIn: https://www.linkedin.com/in/neyyala-santosh-kumar-008797207/  
+- 💻 GitHub: https://github.com/SantoshKumarNeyyala  
 
 ---
 
 ## 🚀 How to Run Locally
 
 ```bash
-git clone https://nomulavarunnetha.github.io/Portfolio/
+git clone https://github.com/SantoshKumarNeyyala/portfolio.git
 cd portfolio
