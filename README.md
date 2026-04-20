@@ -4,7 +4,7 @@ Welcome to my personal portfolio website 🚀
 This portfolio showcases my skills, projects, and certifications.
 
 🔗 **Live Website:**  
-https://SantoshKumarNeyyala.github.io/Portfolio/
+https://nomulavarunnetha.github.io/Portfolio/
 
 ---
 
@@ -33,8 +33,10 @@ I enjoy learning from scratch and building practical projects.
 
 ## 📂 Projects
 
-### 🏦 SmartBank
-A secure banking workflow simulation system with authentication and transaction handling.
+### 🏦Loan Risk Analyzer
+Built a full-stack Loan Risk Analysis system. Implemented authentication, CRUD, dashboard, and filtering. Integrated SQL Server with Flask backend. Designed clean and responsive UI
+
+
 
 ### 👤 Smart Attendance System
 Face recognition attendance system using anti-spoofing techniques.
@@ -53,15 +55,16 @@ Data analysis project using Python and Pandas to generate insights.
 
 ## 📞 Contact
 
-- 📧 Email: nsantosh5885@gmail.com  
-- 📱 Phone: +91 9110594627  
-- 🔗 LinkedIn: https://www.linkedin.com/in/neyyala-santosh-kumar-008797207/  
-- 💻 GitHub: https://github.com/SantoshKumarNeyyala  
+- 📧 Email: nomulavarunnetha@gmail.com  
+- 📱 Phone: +91 9030578749  
+- 🔗 LinkedIn: https://www.linkedin.com/in/nomula-varun-41ba74214/?skipRedirect=true 
+- 💻 GitHub: https://github.com/Nomulavarunnetha
+ 
 
 ---
 
 ## 🚀 How to Run Locally
 
 ```bash
-git clone https://github.com/SantoshKumarNeyyala/portfolio.git
+git clone https://nomulavarunnetha.github.io/Portfolio/
 cd portfolio
